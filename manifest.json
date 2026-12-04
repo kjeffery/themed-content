@@ -26,9 +26,9 @@
     },
     {
       "bytes": 4096614,
-      "path": "menus-03148a2b70e02967.json",
+      "path": "menus-1c5c8a1d350e5a27.json",
       "role": "menus",
-      "sha256": "03148a2b70e02967717a01a6a37e3e37e357fc2a4225c6e75b9121bc73b14beb"
+      "sha256": "1c5c8a1d350e5a272135e94d64bdda2706797d0d2bcfb3afb0f89698c0d2a940"
     },
     {
       "bytes": 20335,
@@ -55,6 +55,6 @@
       "sha256": "d1a2bd3ddd59d6bdb8b10603d71f387211aaf64cf06c9fcdd7bece4d1e6925ad"
     }
   ],
-  "generatedAt": "2026-12-03T13:09:16Z",
+  "generatedAt": "2026-12-04T19:38:01Z",
   "manifestVersion": 1
 }
